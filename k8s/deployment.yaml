@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: wallpaper-deployment
+spec:
+  replicas: 2  # This creates 2 copies of your app for redundancy
+  selector:
+    matchLabels:
+      app: wallpaper-app
+  template:
+    metadata:
+      labels:
+        app: wallpaper-app
+    spec:
+      containers:
+      - name: wallpaper-container
+        image: harishk990/wallpaper-downloader:v1
+        imagePullPolicy: IfNotPresent  # <--- Add this line
+        ports:
+        - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: wallpaper-service
+spec:
+  type: NodePort
+  selector:
+    app: wallpaper-app
+  ports:
+    - port: 80
+      targetPort: 80
+      nodePort: 30001 # This is the port you'll use to access the app

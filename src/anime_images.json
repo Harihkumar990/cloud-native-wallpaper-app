@@ -1,0 +1,552 @@
+[
+  {
+    "id": 1,
+    "url": "https://i.pinimg.com/736x/ab/5b/cd/ab5bcd79e3c340c09dc37f19f320f4f9.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 2,
+    "url": "https://i.pinimg.com/736x/d8/91/a2/d891a2ca2d02f780dee3cb51df714a65.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 3,
+    "url": "https://i.pinimg.com/736x/1c/10/28/1c1028e8832b043b5d35e503912e8f07.jpg",
+    "anime_name": "Tokyo Revengers"
+  },
+  {
+    "id": 4,
+    "url": "https://i.pinimg.com/736x/ae/1b/92/ae1b92bad1c234649e0bc879fe33320b.jpg",
+    "anime_name": "Kaiju No. 8"
+  },
+  {
+    "id": 5,
+    "url": "https://i.pinimg.com/736x/65/da/fb/65dafb49fed4ff91da4f32dfa8a6db7c.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 6,
+    "url": "https://i.pinimg.com/736x/b2/5d/0d/b25d0ddcbe9bca6915891dfc4ec8cdb8.jpg",
+    "anime_name": "Solo levelling"
+  },
+  {
+    "id": 7,
+    "url": "https://i.pinimg.com/1200x/38/b6/c7/38b6c7ec30a9912c0a0fe4fa09f3a638.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 8,
+    "url": "https://i.pinimg.com/736x/d4/c0/e5/d4c0e566169a043f9e1c2b81757556aa.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 9,
+    "url": "https://i.pinimg.com/736x/4e/87/53/4e87539132ddc2f1c4b3f57de588c92f.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 10,
+    "url": "https://i.pinimg.com/736x/3f/8a/4d/3f8a4d8d1ea5f661ad966c56abdd5bb6.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 11,
+    "url": "https://i.pinimg.com/736x/d1/f7/00/d1f7001246b949e4abb680ae2586a99b.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 12,
+    "url": "https://i.pinimg.com/736x/09/20/e5/0920e522fc61f7befaa94d13594cc888.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 13,
+    "url": "https://i.pinimg.com/1200x/e6/26/11/e626116c782c677155e49688e4f5ccf4.jpg",
+    "anime_name": "Solo levelling"
+  },
+  {
+    "id": 14,
+    "url": "https://i.pinimg.com/736x/b9/88/45/b98845597fab5dc39995b02f506ec2a2.jpg",
+    "anime_name": "Sakamoto Days Gone"
+  },
+  {
+    "id": 15,
+    "url": "https://i.pinimg.com/736x/e4/68/4e/e4684e3bae53a6cee31e0a4b3a556c89.jpg",
+    "anime_name": "Dr. Stone"
+  },
+  {
+    "id": 16,
+    "url": "https://i.pinimg.com/736x/98/36/4a/98364a4f56a91a8c6e8074825dcb62f3.jpg",
+    "anime_name": "Kaiju No. 8"
+  },
+  {
+    "id": 17,
+    "url": "https://i.pinimg.com/736x/e9/43/27/e94327533fbf18a1949e642289e0d4df.jpg",
+    "anime_name": "Attack on titans"
+  },
+  {
+    "id": 18,
+    "url": "https://i.pinimg.com/736x/28/ad/8c/28ad8c8d61783544098093f8565fcd35.jpg",
+    "anime_name": "Solo levelling"
+  },
+  {
+    "id": 19,
+    "url": "https://i.pinimg.com/736x/36/6f/79/366f79891e56e83f27ca9eeb1f40bffd.jpg",
+    "anime_name": "Wind Breaker"
+  },
+  {
+    "id": 20,
+    "url": "https://i.pinimg.com/736x/99/4b/8f/994b8fddd2e9a27da5bb669e095ee045.jpg",
+    "anime_name": "One Piece"
+  },
+  {
+    "id": 21,
+    "url": "https://i.pinimg.com/736x/a2/94/ff/a294ff1800d9190f8f159716fd19098f.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 22,
+    "url": "https://i.pinimg.com/736x/95/c3/9a/95c39a5948b5902c3571cd396668c20a.jpg",
+    "anime_name": "One Piece"
+  },
+  {
+    "id": 23,
+    "url": "https://i.pinimg.com/736x/5b/4a/b6/5b4ab6e9be0df963f46e760042278a42.jpg",
+    "anime_name": "Solo levelling"
+  },
+  {
+    "id": 24,
+    "url": "https://i.pinimg.com/736x/34/76/e3/3476e341cca24a2545d8e3279510ca62.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 25,
+    "url": "https://i.pinimg.com/736x/a3/79/a0/a379a072593376f4c6aa4a6126599c5d.jpg",
+    "anime_name": "Tokyo Revengers"
+  },
+  {
+    "id": 26,
+    "url": "https://i.pinimg.com/736x/d5/98/52/d59852cf5a6dda10c927433d52217f9f.jpg",
+    "anime_name": "Sakamoto Days Gone"
+  },
+  {
+    "id": 27,
+    "url": "https://i.pinimg.com/736x/d9/ee/03/d9ee032a08d6fdeb11fc7f079361666a.jpg",
+    "anime_name": "Sakamoto Days Gone"
+  },
+  {
+    "id": 28,
+    "url": "https://i.pinimg.com/736x/e9/83/38/e983389de0c8d99a38d6014517282954.jpg",
+    "anime_name": "One Piece"
+  },
+  {
+    "id": 29,
+    "url": "https://i.pinimg.com/736x/f3/11/25/f3112550446cc37658c6b5787ae75193.jpg",
+    "anime_name": "Tokyo Revengers"
+  },
+  {
+    "id": 30,
+    "url": "https://i.pinimg.com/736x/b5/ff/08/b5ff08e86e8454c5eb59bf5cf97924d1.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 31,
+    "url": "https://i.pinimg.com/736x/5f/37/b4/5f37b4a8a62e13fc037a1754d5f7bac9.jpg",
+    "anime_name": "Attack on titans"
+  },
+  {
+    "id": 32,
+    "url": "https://i.pinimg.com/736x/00/df/a8/00dfa898aa65cef8b7826afaadc90dae.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 33,
+    "url": "https://i.pinimg.com/1200x/67/61/8b/67618b86afce7c5ee8dd7b715cb29f54.jpg",
+    "anime_name": "Dr. Stone"
+  },
+  {
+    "id": 34,
+    "url": "https://i.pinimg.com/736x/53/f1/11/53f111e24ce06d5675603a651b1fcb4e.jpg",
+    "anime_name": "One Piece"
+  },
+  {
+    "id": 35,
+    "url": "https://i.pinimg.com/736x/9c/70/9c/9c709c08c2741bd9bd4ad59376cf6444.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 36,
+    "url": "https://i.pinimg.com/736x/d0/18/3b/d0183b1156a307e5c731adc9f0794a2a.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 37,
+    "url": "https://i.pinimg.com/736x/67/7c/95/677c950fdc36cd145f8c34e81671010c.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 38,
+    "url": "https://i.pinimg.com/736x/76/d8/00/76d800e3a84568e143c224bf8931dc5b.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 39,
+    "url": "https://i.pinimg.com/736x/ae/cc/4c/aecc4c9bae6c22a1e0ecb7183939042f.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 40,
+    "url": "https://i.pinimg.com/736x/f5/be/df/f5bedf73cea46e267ac1c4adada86d62.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 41,
+    "url": "https://i.pinimg.com/736x/5b/e5/c1/5be5c153edc3e7be0ebbdcda61960aaa.jpg",
+    "anime_name": "Solo levelling"
+  },
+  {
+    "id": 42,
+    "url": "https://i.pinimg.com/1200x/dd/f3/5a/ddf35ab22a5ff30070e51208c6b1eecf.jpg",
+    "anime_name": "Solo levelling"
+  },
+  {
+    "id": 43,
+    "url": "https://i.pinimg.com/736x/e7/f9/1f/e7f91f88710af53adaa362ea93e18dfd.jpg",
+    "anime_name": "Attack on titans"
+  },
+  {
+    "id": 44,
+    "url": "https://i.pinimg.com/736x/75/ae/8f/75ae8ffaae892626c4bd270ca39a8d63.jpg",
+    "anime_name": "Attack on titans"
+  },
+  {
+    "id": 45,
+    "url": "https://i.pinimg.com/736x/71/08/a2/7108a205c7599b181e7c548cdf6d151b.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 46,
+    "url": "https://i.pinimg.com/736x/ae/cc/4c/aecc4c9bae6c22a1e0ecb7183939042f.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 47,
+    "url": "https://i.pinimg.com/736x/57/30/2c/57302c0749f86843295d8c1d5759a814.jpg",
+    "anime_name": "One Piece"
+  },
+  {
+    "id": 48,
+    "url": "https://i.pinimg.com/736x/ad/b9/e3/adb9e3d03619f77abadde5f92fb67773.jpg",
+    "anime_name": "One Piece"
+  },
+  {
+    "id": 49,
+    "url": "https://i.pinimg.com/736x/3f/d8/3e/3fd83e2a7612d9f297faa3a89fac849a.jpg",
+    "anime_name": "Wind Breaker"
+  },
+  {
+    "id": 50,
+    "url": "https://i.pinimg.com/736x/e3/9c/4b/e39c4bbd096547c11ad28f2afc1c716a.jpg",
+    "anime_name": "Solo levelling"
+  },
+  {
+    "id": 51,
+    "url": "https://i.pinimg.com/736x/73/a3/c6/73a3c6ec3ada5ad8bd4c29e4cab25afc.jpg",
+    "anime_name": "Tokyo Revengers"
+  },
+  {
+    "id": 52,
+    "url": "https://i.pinimg.com/736x/59/19/0d/59190d06bf7cf9dd960890942a1d094f.jpg",
+    "anime_name": "Solo levelling"
+  },
+  {
+    "id": 53,
+    "url": "https://i.pinimg.com/736x/8f/e0/16/8fe016d629821bfc775291fec320fe75.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 54,
+    "url": "https://i.pinimg.com/736x/92/a3/3f/92a33fd259241144eec72a3fb4819af7.jpg",
+    "anime_name": "Tokyo Revengers"
+  },
+  {
+    "id": 55,
+    "url": "https://i.pinimg.com/736x/cb/bf/af/cbbfaf74bd69a2c083491f33dc5d7e52.jpg",
+    "anime_name": "Dr. Stone"
+  },
+  {
+    "id": 56,
+    "url": "https://i.pinimg.com/736x/15/39/7e/15397eb7e3680b727931c8e9c3b80401.jpg",
+    "anime_name": "Wind Breaker"
+  },
+  {
+    "id": 57,
+    "url": "https://i.pinimg.com/1200x/a6/bd/9c/a6bd9c9a78640fcf311764db52ea0769.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 58,
+    "url": "https://i.pinimg.com/736x/7e/3e/4d/7e3e4df08654eea42cdd622302ffd8dc.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 59,
+    "url": "https://i.pinimg.com/736x/e3/6e/dc/e36edc9f1dad866c703e296b2562a630.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 60,
+    "url": "https://i.pinimg.com/736x/84/97/3a/84973a1aa500cbe70b08cd61907acf64.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 61,
+    "url": "https://i.pinimg.com/736x/04/8b/a8/048ba8666955229374e99a96bc6297d7.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 62,
+    "url": "https://i.pinimg.com/736x/40/96/aa/4096aad813f13d2ebf02360e7d642d2d.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 63,
+    "url": "https://i.pinimg.com/736x/14/33/07/14330701f5482f0aad7262faff0ebffa.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 64,
+    "url": "https://i.pinimg.com/1200x/bf/4a/ff/bf4affd8c1eea7ac8040e24ddf972eaf.jpg",
+    "anime_name": "Dr. Stone"
+  },
+  {
+    "id": 65,
+    "url": "https://i.pinimg.com/1200x/45/77/c2/4577c220f63e7eeab5d9cb1a0114d540.jpg",
+    "anime_name": "Dr. Stone"
+  },
+  {
+    "id": 66,
+    "url": "https://i.pinimg.com/736x/c0/15/94/c0159496b74c8c028239bd3808975f91.jpg",
+    "anime_name": "Attack on titans"
+  },
+  {
+    "id": 67,
+    "url": "https://i.pinimg.com/736x/a2/65/2c/a2652c00ede3fd60ba19b5607d2713a2.jpg",
+    "anime_name": "Kaiju No. 8"
+  },
+  {
+    "id": 68,
+    "url": "https://i.pinimg.com/736x/ce/b7/3e/ceb73e29b044af544817fa875f272444.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 69,
+    "url": "https://i.pinimg.com/1200x/97/54/f9/9754f957dce93374b438114ba889a634.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 70,
+    "url": "https://i.pinimg.com/736x/ba/c2/7f/bac27f30eed3e2fef330e2f20a462a88.jpg",
+    "anime_name": "Solo levelling"
+  },
+  {
+    "id": 71,
+    "url": "https://i.pinimg.com/736x/b6/65/53/b665537600de377607525b76dc76906b.jpg",
+    "anime_name": "Kaiju No. 8"
+  },
+  {
+    "id": 72,
+    "url": "https://i.pinimg.com/736x/6d/de/c2/6ddec2aaadd84b0f3ab0352c3de7936d.jpg",
+    "anime_name": "One Piece"
+  },
+  {
+    "id": 73,
+    "url": "https://i.pinimg.com/736x/dd/66/10/dd6610387e2bd27b12b5cad96ac08fad.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 74,
+    "url": "https://i.pinimg.com/1200x/02/31/0b/02310b78bd02e6ae5a608f6f55eaa766.jpg",
+    "anime_name": "One Piece"
+  },
+  {
+    "id": 75,
+    "url": "https://i.pinimg.com/736x/93/35/df/9335df6ddf15055ad327f44b63694e7d.jpg",
+    "anime_name": "Sakamoto Days Gone"
+  },
+  {
+    "id": 76,
+    "url": "https://i.pinimg.com/736x/b1/b0/bd/b1b0bdefffa99620406d8deb6671e75b.jpg",
+    "anime_name": "One Piece"
+  },
+  {
+    "id": 77,
+    "url": "https://i.pinimg.com/736x/33/c4/f1/33c4f1e78d29098a2a46ff6fa4827f38.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 78,
+    "url": "https://i.pinimg.com/736x/ef/f7/62/eff7624710adc94c62bf3d068ece365f.jpg",
+    "anime_name": "Dr. Stone"
+  },
+  {
+    "id": 79,
+    "url": "https://i.pinimg.com/1200x/54/5b/d8/545bd8c70517c0e913f4201ff349ceed.jpg",
+    "anime_name": "Kaiju No. 8"
+  },
+  {
+    "id": 80,
+    "url": "https://i.pinimg.com/1200x/2c/57/f0/2c57f0948c0b63c130733bac17644f61.jpg",
+    "anime_name": "Tokyo Revengers"
+  },
+  {
+    "id": 81,
+    "url": "https://i.pinimg.com/736x/a0/4f/e5/a04fe5d5a7e142da0ef91014a8f906d7.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 82,
+    "url": "https://i.pinimg.com/1200x/15/24/a6/1524a6e38634bfea6750fa8557cca53c.jpg",
+    "anime_name": "One Piece"
+  },
+  {
+    "id": 83,
+    "url": "https://i.pinimg.com/736x/da/59/1a/da591a4d73675c6dc464170c6721e404.jpg",
+    "anime_name": "Sakamoto Days Gone"
+  },
+  {
+    "id": 84,
+    "url": "https://i.pinimg.com/1200x/79/cc/8c/79cc8cb5e7da71f74ad3e132823b730c.jpg",
+    "anime_name": "Kaiju No. 8"
+  },
+  {
+    "id": 85,
+    "url": "https://i.pinimg.com/736x/de/61/f7/de61f76b095cbe7bc242875965864340.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 86,
+    "url": "https://i.pinimg.com/736x/02/6b/b2/026bb2ca859103b160d09385411bea58.jpg",
+    "anime_name": "Tokyo Revengers"
+  },
+  {
+    "id": 87,
+    "url": "https://i.pinimg.com/736x/d5/05/e1/d505e11c5137cab0e4160717309a0911.jpg",
+    "anime_name": "Solo levelling"
+  },
+  {
+    "id": 88,
+    "url": "https://i.pinimg.com/736x/76/5a/45/765a45845ae140c23b8c9684ece4727a.jpg",
+    "anime_name": "Tokyo Revengers"
+  },
+  {
+    "id": 89,
+    "url": "https://i.pinimg.com/736x/17/8d/6e/178d6e10cdd78e1a50bfae684c627afe.jpg",
+    "anime_name": "Kaiju No. 8"
+  },
+  {
+    "id": 90,
+    "url": "https://i.pinimg.com/1200x/83/a7/0c/83a70caa35a5cc75da7cc48c4ea3eb8f.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 91,
+    "url": "https://i.pinimg.com/736x/fa/b3/c7/fab3c7fc01d8262e7361bdf7f699213e.jpg",
+    "anime_name": "Kaiju No. 8"
+  },
+  {
+    "id": 92,
+    "url": "https://i.pinimg.com/736x/28/f7/62/28f7620f555b2dbcc22fa3857e372da1.jpg",
+    "anime_name": "Dr. Stone"
+  },
+  {
+    "id": 93,
+    "url": "https://i.pinimg.com/736x/ea/84/2f/ea842f17e71afe57f96dc272d0e36a7f.jpg",
+    "anime_name": "Kaiju No. 8"
+  },
+  {
+    "id": 94,
+    "url": "https://i.pinimg.com/1200x/f6/99/41/f699412d646020d6432e381af74ad89d.jpg",
+    "anime_name": "Wind Breaker"
+  },
+  {
+    "id": 95,
+    "url": "https://i.pinimg.com/736x/bd/11/b6/bd11b6b33fcdb50c1b95595454518bf7.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 96,
+    "url": "https://i.pinimg.com/736x/ca/10/2b/ca102b4e0c367a41f33c9f0438236841.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 97,
+    "url": "https://i.pinimg.com/1200x/ba/9b/2d/ba9b2d026d1f0595fa2afbe0c8a4f9cd.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 98,
+    "url": "https://i.pinimg.com/1200x/16/67/e2/1667e2922cd8ce347562ca922f6b6dc6.jpg",
+    "anime_name": "One Piece"
+  },
+  {
+    "id": 99,
+    "url": "https://i.pinimg.com/1200x/cc/5a/c8/cc5ac8a3870810070b44151e6fb5b538.jpg",
+    "anime_name": "My Hero Academia"
+  },
+  {
+    "id": 100,
+    "url": "https://i.pinimg.com/736x/b9/fb/f8/b9fbf86012dd58d504d000818569f360.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 101,
+    "url": "https://i.pinimg.com/1200x/3a/ab/ca/3aabca40c89ea6ee01e1e581c0f8e79a.jpg",
+    "anime_name": "Demon Slayer"
+  },
+  {
+    "id": 102,
+    "url": "https://i.pinimg.com/1200x/53/4b/38/534b38f4a9369dcc249b7dd30d08df24.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 103,
+    "url": "https://i.pinimg.com/736x/cb/88/eb/cb88eb86c4cef95ffaadec995b21d80b.jpg",
+    "anime_name": "Attack on titans"
+  },
+  {
+    "id": 104,
+    "url": "https://i.pinimg.com/736x/00/df/a8/00dfa898aa65cef8b7826afaadc90dae.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 105,
+    "url": "https://i.pinimg.com/1200x/57/fe/46/57fe46f486894c7a12a6c634f757d446.jpg",
+    "anime_name": "Attack on titans"
+  },
+  {
+    "id": 106,
+    "url": "https://i.pinimg.com/1200x/2f/72/5d/2f725d0479ffc06721d04a5c6cf733c1.jpg",
+    "anime_name": "Attack on titans"
+  },
+  {
+    "id": 107,
+    "url": "https://i.pinimg.com/1200x/05/2a/df/052adf4b80535a5c4d50a199b29d4530.jpg",
+    "anime_name": "Jujtsu Kisen"
+  },
+  {
+    "id": 108,
+    "url": "https://i.pinimg.com/1200x/cb/c3/a1/cbc3a159a64ad5849b7db852c23172b4.jpg",
+    "anime_name": "Sakamoto Days Gone"
+  },
+  {
+    "id": 109,
+    "url": "https://i.pinimg.com/736x/70/bc/9a/70bc9af90a3d3921a111194d11111e02.jpg",
+    "anime_name": "Sakamoto Days Gone"
+  },
+  {
+    "id": 110,
+    "url": "https://i.pinimg.com/736x/f3/11/25/f3112550446cc37658c6b5787ae75193.jpg",
+    "anime_name": "Tokyo Revengers"
+  }
+]

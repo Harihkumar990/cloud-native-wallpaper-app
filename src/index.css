@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+/* ======================================= */
+/* 1. Global/Reset Styles */
+/* ======================================= */
+
+/* Ensure smooth scrolling experience */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Base font and box-sizing reset */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* You might want to define a background color here */
+    background-color: #1a1a1a; /* Example dark background */
+}
+
+
+/* ======================================= */
+/* 2. Custom Tailwind Utility Classes */
+/* ======================================= */
+
+/* Custom rounded-4xl class (not built into standard Tailwind) */
+.rounded-4xl {
+    border-radius: 2rem; /* Equivalent to 32px */
+}
+
+
+/* ======================================= */
+/* 3. ImageAnimation Specific Styles */
+/* ======================================= */
+
+/* Apply the initial size for GSAP to target. 
+   On mobile, this will be overridden by the w-24/h-24 classes in JSX. */
+.gallery-item {
+    transition: none; /* Disable default transitions to let GSAP take control */
+    will-change: transform, width, height; /* Performance boost for GSAP */
+}
+
+/* ======================================= */
+/* 4. Responsive Enhancements */
+/* ======================================= */
+
+/* Media Query for Tablets and Desktops (min-width: 768px) */
+@media (min-width: 768px) {
+    /* For the Sample component, ensure the media-list is pinned nicely */
+    #media-list {
+        padding-left: 0;
+        padding-right: 0;
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+/* Media Query for very small phones (optional, but good for tight layouts) */
+@media (max-width: 380px) {
+    /* Reduce padding/margin on tiny screens */
+    .mx-4 {
+        margin-left: 0.5rem;
+        margin-right: 0.5rem;
+    }
+}
+.scroll-container {
+  overflow-x: scroll;
+  overflow-y: hidden; /* hide vertical scroll */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+
+.hidden-container {
+    overflow-y: auto;
+    overflow-x: hidden;
+    
+}
+.hidden-container::-webkit-scrollbar {
+    display: none;
+}
+.scroll-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
